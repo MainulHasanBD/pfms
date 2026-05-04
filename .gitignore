@@ -1,0 +1,37 @@
+```
+# Dependencies
+.pub/
+.dart_tool/
+build/
+
+# Generated files
+lib/l10n/generated/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution
+dist/
+bin/
+```
